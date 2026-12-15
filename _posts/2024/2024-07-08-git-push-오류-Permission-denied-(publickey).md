@@ -3,7 +3,7 @@ title: "git push 오류 Permission denied (publickey)"
 author: hcbak
 date: 2024-07-08 17:36:27 +0900
 categories: [VCS, Git]
-media_subpath: /assets/img/posts/blog/2024-07-08-git-push-오류-Permission-denied-(publickey)/
+media_subpath: /assets/img/posts/blog/2024/2024-07-08-git-push-오류-Permission-denied-(publickey)/
 ---
 
 ### 오류
