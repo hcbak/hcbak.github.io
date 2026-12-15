@@ -3,7 +3,7 @@ title: "Spring Security 시작"
 author: hcbak
 date: 2025-02-24 20:33:28 +0900
 categories: [Backend, Spring Boot]
-img_path: /assets/img/posts/blog/2025-02-24-Spring-Security-시작
+media_subpath: /assets/img/posts/blog/2025-02-24-Spring-Security-시작
 ---
 
 Java|21

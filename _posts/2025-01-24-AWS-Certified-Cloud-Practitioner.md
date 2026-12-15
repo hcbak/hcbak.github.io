@@ -3,7 +3,7 @@ title: "AWS Certified Cloud Practitioner"
 author: hcbak
 date: 2025-01-24 22:42:29 +0900
 categories: [Study, Certification]
-img_path: /assets/img/posts/blog/2025-01-24-AWS-Certified-Cloud-Practitioner/
+media_subpath: /assets/img/posts/blog/2025-01-24-AWS-Certified-Cloud-Practitioner/
 ---
 
 자격증 취득 기념으로 정보를 남기고자 작성하는 글이다!

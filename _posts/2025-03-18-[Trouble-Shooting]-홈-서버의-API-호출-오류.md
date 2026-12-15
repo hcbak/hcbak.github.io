@@ -3,7 +3,7 @@ title: "[Trouble Shooting] 홈 서버의 API 호출 오류"
 author: hcbak
 date: 2025-03-18 17:34:19 +0900
 categories: [Server]
-img_path: /assets/img/posts/blog/2025-03-18-[Trouble-Shooting]-홈-서버의-API-호출-오류/
+media_subpath: /assets/img/posts/blog/2025-03-18-[Trouble-Shooting]-홈-서버의-API-호출-오류/
 ---
 
 ## 발단
